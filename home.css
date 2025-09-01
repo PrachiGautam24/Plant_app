@@ -1,0 +1,187 @@
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar-nav button {
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      width: 100px;
+      height: 40px;
+      text-align: center;
+      font-size: 17px;
+    }
+
+    .navbar-nav li a {
+      color: #2e7d32;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .hero {
+      background: url('hero.jpg') no-repeat center/cover;
+      background-size: cover;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-left: 60px;
+      color: rgb(5, 5, 5);
+      
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-top: 10px;
+      max-width: 600px;
+      font-weight: bold;
+    }
+
+
+    .container a{
+      border-radius: 30px;
+      width: 100%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin: 40px 0 40px;
+      font-size: 40px;
+      font-weight: bold;
+      color: #2e7d32;
+    }
+
+    .card-title {
+      color: #2e7d32;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      transition: 0.3s ease-in-out;
+    }
+    .logo{
+        padding: 2px;
+    }
+
+
+    /* plant care section */
+
+        .plant-care-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #e9f8ef; /* soft plant green */
+    color: #1d1d1d;
+    }
+
+    .plant-care-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+    }
+
+    .plant-care-section .subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    color: #555;
+    }
+
+    .care-tips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    }
+
+    .tip {
+    flex: 1 1 250px;
+    max-width: 300px;
+    }
+
+    .tip .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    }
+
+    .tip h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    }
+
+    .tip p {
+    font-size: 0.95rem;
+    color: #444;
+    }
+
+    /* footer */
+
+    .footer {
+    background-color: #0e0f23;
+    color: #fff;
+    padding: 60px 20px 20px;
+    font-family: 'Segoe UI', sans-serif;
+    }
+
+    .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    }
+
+    .footer-col {
+    flex: 1 1 200px;
+    margin: 20px;
+    }
+
+    .footer-col h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    }
+
+    .footer-col ul {
+    list-style: none;
+    padding: 0;
+    }
+
+    .footer-col ul li {
+    margin-bottom: 10px;
+    }
+
+    .footer-col ul li a {
+    color: #c0c0c0;
+    text-decoration: none;
+    transition: color 0.3s;
+    }
+
+    .footer-col ul li a:hover {
+    color: #94bf44;
+    }
+
+    .footer-col.brand h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    }
+
+    .footer-col.brand p {
+    font-size: 14px;
+    color: #aaa;
+    }
+
+    .footer-bottom {
+    border-top: 1px solid #2e2e40;
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #aaa;
+    }
